@@ -1,0 +1,16 @@
+[
+  {
+    "key": "backup-example",
+    "observed_at": "2026-08-27T05:00:00Z",
+    "severity": "warning",
+    "source": "backup",
+    "summary": "The example backup completed outside its freshness window."
+  },
+  {
+    "key": "service-example",
+    "observed_at": "2026-08-27T05:10:00Z",
+    "severity": "critical",
+    "source": "monitoring",
+    "summary": "The example service check failed."
+  }
+]

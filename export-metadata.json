@@ -1,0 +1,15 @@
+{
+  "description": "Freshness-aware overnight evidence collection, correlation, citations, and bounded AI escalation.",
+  "export_date": "2026-08-27",
+  "homepage": "https://billgernert.com/projects/aiops-triage/",
+  "license": "Apache-2.0",
+  "name": "aiops-morning-triage",
+  "topics": [
+    "aiops",
+    "monitoring",
+    "incident-response",
+    "jenkins",
+    "python",
+    "observability"
+  ]
+}
